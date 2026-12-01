@@ -49,5 +49,15 @@ namespace SmartHomeController
             Console.WriteLine($"Brightness: {Brightness}%, Colour: {Colour}");
         }
 
+        public void SetBrightness(double newBrightness)
+        {
+            Brightness = newBrightness;
+        }
+
+        public override string ToCSV()
+        {
+            return $"Light, {base.ToCSV()},{Brightness},{Colour}";
+        }
+
     }
 }
