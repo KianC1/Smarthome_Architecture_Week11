@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace SmartHomeController
+{
+    public class DeviceStorage
+    {
+        private string filepath;
+
+        public string FilePath
+        {
+            get { return filepath; }
+            set { filepath = value; }
+        }
+
+        public DeviceStorage(string csv_filepath)
+        {
+            this.filepath = csv_filepath;
+        }
+
+        public bool FileExists()
+        {
+            return File.Exists(filepath);
+        }
+
+
+    }
+}
